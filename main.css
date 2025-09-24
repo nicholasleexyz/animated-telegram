@@ -140,13 +140,6 @@ input[type="checkbox"] {
     /* Material teal accent */
 }
 
-/* Mobile layout */
-@media (max-width: 768px) {
-    .container {
-        width: 100%;
-        border-radius: 0;
-    }
-}
 
 
 
@@ -190,8 +183,11 @@ body {
 /* Mobile: full width */
 @media (max-width: 768px) {
     .container {
-        width: 100%;
-        padding: 0 0.5rem;
+        width: 100vw;
+        margin-inline: 0;
+        padding-inline: 2rem;
+        /* background-color: red; */
+        border-radius: 0;
     }
 }
 
